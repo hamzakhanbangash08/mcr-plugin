@@ -1,0 +1,75 @@
+body{
+    background-color: red;
+}
+.mcr-plugin-copyright {
+    background-color: blue;
+    font-size: 12px;
+    color: #fff;
+    text-align: center;
+    display: block;
+    padding: 10px;
+}
+
+
+/* GitHub Card */
+.github-card {
+    width: 28rem;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    background: #fff;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.github-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.github-avatar {
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    margin: -70px auto 15px auto;
+    border: 5px solid #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    background: #fff;
+    position: relative;
+    z-index: 1;
+}
+
+.github-card .card-body {
+    padding-top: 0;
+}
+
+.github-card .card-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.github-card .card-text {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.btn-gradient-primary {
+    padding: 10px 20px;
+    font-weight: 600;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: white;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-gradient-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
